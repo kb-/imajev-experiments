@@ -52,7 +52,7 @@ def main() -> int:
     parser.add_argument("--base", default="HEAD", help="Git revision to compare")
     parser.add_argument("--staged", action="store_true", help="Compare the index")
     arguments = parser.parse_args()
-    args = ["diff", "--name-only", "-z", "--diff-filter=ACMR"]
+    args = ["diff", "--name-only", "-z", "--diff-filter=ACMRD"]
     if arguments.staged:
         args.append("--cached")
     args.append(arguments.base)
